@@ -1,4 +1,4 @@
-# 🚩 ज्ञानसरिता (Gnyansarita) - Maharashtra Board Marathi Learning Platform
+# 🚩 MahboardMarathiLearning (ज्ञानसरिता) - Maharashtra Board Marathi Learning Platform
 
 🔗 **Live App URL**: [https://ais-pre-smg6b5reyopuat3kodojju-572381481977.asia-east1.run.app](https://ais-pre-smg6b5reyopuat3kodojju-572381481977.asia-east1.run.app)  
 🛠️ **Development Preview**: [https://ais-dev-smg6b5reyopuat3kodojju-572381481977.asia-east1.run.app](https://ais-dev-smg6b5reyopuat3kodojju-572381481977.asia-east1.run.app)

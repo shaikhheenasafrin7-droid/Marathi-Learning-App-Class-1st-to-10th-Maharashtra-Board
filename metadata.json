@@ -1,6 +1,6 @@
 {
-  "name": "मराठी ज्ञानसरिता (Class 9 & 10 Marathi Literature & Grammar)",
-  "description": "Interactive Maharashtra State Board 9th & 10th Marathi learning platform featuring audio lessons, grammar exercises, quizzes, AI Marathi Guru tutor, and gamified rewards.",
+  "name": "ज्ञानसरिता - MahboardMarathiLearning",
+  "description": "Interactive Maharashtra State Board Class 1 to 10 Marathi learning platform featuring audio lessons, line-by-line chapter explanations, grammar exercises, quizzes, and AI Marathi Guru tutor.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

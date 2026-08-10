@@ -13,13 +13,13 @@ The application combines playful visual learning for primary students (Class 1�
 
 ## 🌟 Key Features
 
-### 1. 🎨 बालविश्व (Kids Corner - Class 1 to 8)
+### 1. 🎨 बालविश्व (Kids Corner)
 - **मराठी मुळाक्षरे (Interactive Alphabet)**: Learn Swar (स्वर) and Vyanjan (व्यंजने) with picture cards, example sentences, and audio pronunciations.
 - **बालगीते व गाणी (Rhymes & Voice Reader)**: Classic Balbharati poems (e.g., *नाच रे मोरा*, *झुक झुक अगिनगाडी*, *चॉकोलेटचा बंगला*) with built-in Marathi Speech Synthesis audio reader and English translations.
 - **बालगोष्टी (Illustrated Storybook)**: Step-by-step moral stories (e.g., *ससा आणि कासव*, *चुलबुली लिला*, *प्रामाणिक लाकूडतोड्या*) with slide navigation and morals.
 - **शब्द खेळ (Fun Quiz Game)**: Interactive word games to build Marathi vocabulary and earn XP rewards.
 
-### 2. 📚 Literature & Audio Lessons (साहित्य व ध्वनी पाठ - Class 9 & 10)
+### 2. 📚 Literature & Audio Lessons (साहित्य व ध्वनी पाठ)
 - **Line-by-Line Recitation**: Audio recitation player for poems and prose across Class 9 and 10 Kumarbharati.
 - **Author Profiles & Board Weightage**: Details on writers, poets, chapter themes, and board examination mark distributions.
 - **Interactive Stanzas**: Click any line of text to hear Marathi speech synthesis recitation.

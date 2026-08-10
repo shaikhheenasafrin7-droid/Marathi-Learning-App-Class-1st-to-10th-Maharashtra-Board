@@ -68,7 +68,10 @@ export interface LiteratureLesson {
   contentLines: {
     lineNo: number;
     text: string;
+    marathiMeaning?: string;
     englishMeaning?: string;
+    difficultWords?: { word: string; meaning: string }[];
+    literaryNote?: string;
   }[];
   meanings: MeaningItem[];
   keyTakeaways: string[];
